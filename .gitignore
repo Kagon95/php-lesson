@@ -1,0 +1,9 @@
+# Ignore sensitive files
+conn.php
+
+# Ignore system files
+.DS_Store
+.idea/
+
+# Ignore XAMPP files
+htdocs/
